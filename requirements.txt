@@ -1,0 +1,30 @@
+# Lab 10: Pipeline Definitivo (RAG, QLoRA e GPU Optimization)
+# Dependências do Laboratório 10
+
+# Core Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Transformers e Modelagem
+transformers>=4.30.0
+bitsandbytes>=0.40.0  # Quantização 4-bits
+datasets>=2.12.0
+
+# Utilitários de Dados e Visualização
+pandas>=1.5.0
+numpy>=1.23.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Otimizações (Opcional)
+flash-attn>=2.0.0  # FlashAttention-2 (pode falhar em alguns sistemas)
+
+# Jupyter e Desenvolvimento
+jupyter>=1.0.0
+ipython>=8.0.0
+ipywidgets>=8.0.0
+
+# Utilitários Gerais
+tqdm>=4.65.0
+pyyaml>=6.0
